@@ -1,0 +1,1859 @@
+[
+  {
+    "id": "hurriyet",
+    "startYear": 1908,
+    "endYear": 1908,
+    "speaker": "Ahmed Rıza Bey",
+    "role": "Meclis-i Mebusan Reisi",
+    "portrait": 1,
+    "place": "Selanik → İstanbul",
+    "title": "Hürriyetin İlanı",
+    "text": "Üçüncü Ordu subayları Kanun-ı Esasi’nin yeniden yürürlüğe konmasını istiyor. Saray geri adım atmaya hazır; fakat yeni düzenin sınırları belirsiz.",
+    "note": "1908 Devrimi meşrutiyeti yeniden kurdu. İttihat ve Terakki henüz devletin tek hâkimi değildi; farklı siyasal çevrelerle rekabet içindeydi.",
+    "left": {
+      "title": "Sarayla uzlaş",
+      "short": "Tedricen",
+      "consequence": "Meşrutiyet açılır; eski düzenin ağları korunur.",
+      "metrics": {
+        "legitimacy": 5,
+        "diplomacy": 2
+      },
+      "qualities": {
+        "constitutionalism": 2,
+        "centralization": 1
+      },
+      "flags": [
+        "constitution"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Tam meşrutiyet",
+      "short": "Hürriyet",
+      "consequence": "Meclis güçlenir; saray ve muhafazakâr çevreler tedirgin olur.",
+      "metrics": {
+        "legitimacy": 9,
+        "army": -4
+      },
+      "qualities": {
+        "constitutionalism": 8,
+        "pluralism": 5
+      },
+      "flags": [
+        "constitution",
+        "strong_parliament"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "bulgaria_bosnia",
+    "startYear": 1908,
+    "endYear": 1909,
+    "speaker": "Hariciye Nazırı",
+    "role": "Bâbıâli",
+    "portrait": 0,
+    "place": "İstanbul",
+    "title": "İmparatorluğun Çeperi",
+    "text": "Bulgaristan bağımsızlığını ilan etti; Avusturya-Macaristan Bosna-Hersek’i ilhak etti. Halk boykot ve sert karşılık istiyor.",
+    "note": "1908 krizi yeni rejimin dış politikadaki ilk büyük sınavıydı; mali tazminat ve diplomasi yoluyla sonuçlandırıldı.",
+    "left": {
+      "title": "Müzakere et",
+      "short": "Tazminat",
+      "consequence": "Savaş önlenir; kayıp hukukî ve mali anlaşmalarla kabullenilir.",
+      "metrics": {
+        "diplomacy": 8,
+        "legitimacy": -3,
+        "treasury": 4
+      },
+      "qualities": {
+        "ententeAlignment": 2
+      },
+      "flags": [
+        "balkan_losses"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Sınırda seferberlik ilan et",
+      "short": "Silaha sarıl",
+      "consequence": "Ordu hazırlıksızdır; caydırıcılık pahalıya mal olur.",
+      "metrics": {
+        "army": 5,
+        "treasury": -9,
+        "diplomacy": -6
+      },
+      "qualities": {
+        "warWeariness": 3,
+        "centralization": 2
+      },
+      "flags": [
+        "balkan_losses",
+        "early_mobilization"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "march_31",
+    "startYear": 1909,
+    "endYear": 1909,
+    "speaker": "Mahmud Şevket Paşa",
+    "role": "Hareket Ordusu Kumandanı",
+    "portrait": 3,
+    "place": "Selanik",
+    "title": "31 Mart Vakası",
+    "text": "İstanbul’da askerî ve dinî bir ayaklanma meşrutiyet düzenini tehdit ediyor. Hareket Ordusu yürümek için emir bekliyor.",
+    "note": "Nisan 1909 ayaklanması bastırıldı; II. Abdülhamid tahttan indirildi ve Mehmed Reşad tahta çıktı.",
+    "left": {
+      "title": "Müzakere heyeti",
+      "short": "İtidal",
+      "consequence": "Kan dökülmesi azalır; karşıdevrimci odakların bir kısmı dağılmaz.",
+      "metrics": {
+        "legitimacy": 6,
+        "army": -2
+      },
+      "qualities": {
+        "civilianProtection": 4,
+        "constitutionalism": 3
+      },
+      "flags": [
+        "resad"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Hareket Ordusu",
+      "short": "İstanbul’a yürü",
+      "consequence": "Düzen hızla kurulur; siyasette ordunun ağırlığı artar.",
+      "metrics": {
+        "army": 10,
+        "legitimacy": 2
+      },
+      "qualities": {
+        "centralization": 6,
+        "constitutionalism": 2
+      },
+      "flags": [
+        "resad",
+        "army_in_politics"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "tripoli",
+    "startYear": 1911,
+    "endYear": 1912,
+    "speaker": "Enver Bey",
+    "role": "Gönüllü subay",
+    "portrait": 2,
+    "place": "Trablusgarp",
+    "title": "Çöl Cephesi",
+    "text": "İtalya Trablusgarp’a saldırdı. Donanma zayıf; genç subaylar gizlice yerel direnişi örgütlemeyi öneriyor.",
+    "note": "1911–12 savaşında Osmanlı subayları yerel kuvvetlerle direniş örgütledi; Balkan krizi barışı zorladı.",
+    "left": {
+      "title": "Diplomatik çıkış",
+      "short": "Uşi yolu",
+      "consequence": "Kuzey Afrika bırakılır; ordu Balkanlar için korunur.",
+      "metrics": {
+        "diplomacy": 6,
+        "legitimacy": -5,
+        "army": 3
+      },
+      "qualities": {
+        "warWeariness": -2
+      },
+      "flags": [
+        "tripoli_peace"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Direnişi büyüt",
+      "short": "Mukavemet",
+      "consequence": "Moral yükselir; uzak savaş hazineyi ve subay kadrosunu tüketir.",
+      "metrics": {
+        "army": 7,
+        "legitimacy": 5,
+        "treasury": -8
+      },
+      "qualities": {
+        "warWeariness": 5
+      },
+      "flags": [
+        "tripoli_resistance"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "balkan_league",
+    "startYear": 1912,
+    "endYear": 1912,
+    "speaker": "Nazım Paşa",
+    "role": "Harbiye Nazırı",
+    "portrait": 3,
+    "place": "İstanbul",
+    "title": "Balkan İttifakı",
+    "text": "Bulgaristan, Sırbistan, Yunanistan ve Karadağ’ın gizli ittifakı hakkında parçalı istihbarat ulaşıyor.",
+    "note": "Osmanlı yönetimi Balkan devletlerinin eşgüdümünü ve savaşın hızını yanlış değerlendirdi.",
+    "left": {
+      "title": "Terhis sürsün",
+      "short": "Sükûnet",
+      "consequence": "Hazine nefes alır; sınır birlikleri eksik yakalanır.",
+      "metrics": {
+        "treasury": 6,
+        "army": -10
+      },
+      "qualities": {
+        "warWeariness": -2
+      },
+      "flags": [
+        "balkan_unready"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Rumeli’yi tahkim et",
+      "short": "Hazırlan",
+      "consequence": "Savaş hazırlığı pahalıdır; ilk bozgunun ölçeği küçülebilir.",
+      "metrics": {
+        "army": 9,
+        "treasury": -9,
+        "diplomacy": -2
+      },
+      "qualities": {
+        "centralization": 3
+      },
+      "flags": [
+        "balkan_ready"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "balkan_refugees",
+    "startYear": 1912,
+    "endYear": 1913,
+    "speaker": "Hilal-i Ahmer Heyeti",
+    "role": "Sıhhiye ve muhacir işleri",
+    "portrait": 5,
+    "place": "Edirne yolu",
+    "title": "Muhacir Kafileleri",
+    "text": "Rumeli’den on binlerce sivil yollara düştü. Salgın, açlık ve intikam söylentileri başkente ulaşıyor.",
+    "note": "Balkan Savaşları büyük ölçekli zorunlu göç, sivil kayıp ve toplumsal radikalleşme yarattı.",
+    "left": {
+      "title": "Orduya öncelik",
+      "short": "Cephe önce",
+      "consequence": "Cephe ikmali korunur; sivil kayıplar ve öfke büyür.",
+      "metrics": {
+        "army": 5,
+        "legitimacy": -9
+      },
+      "qualities": {
+        "civilianProtection": -8,
+        "warWeariness": 5
+      },
+      "flags": [
+        "refugee_neglect"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Seferber yardım",
+      "short": "Kafileleri koru",
+      "consequence": "Sığınak ve iaşe sağlanır; cephe kaynakları azalır.",
+      "metrics": {
+        "legitimacy": 8,
+        "army": -4,
+        "treasury": -6
+      },
+      "qualities": {
+        "civilianProtection": 9,
+        "pluralism": 3
+      },
+      "flags": [
+        "refugee_relief"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "babiali",
+    "startYear": 1913,
+    "endYear": 1913,
+    "speaker": "Talat Bey",
+    "role": "İttihat ve Terakki erkânı",
+    "portrait": 1,
+    "place": "Bâbıâli",
+    "title": "Bâbıâli Baskını",
+    "text": "Hükûmet Edirne’yi bırakmaya hazırlanıyor. İttihatçı subaylar kabineyi zorla devirmek için kapıda.",
+    "note": "23 Ocak 1913 darbesi İttihat ve Terakki iktidarını sertleştiren dönüm noktası oldu.",
+    "left": {
+      "title": "Mecliste mücadele",
+      "short": "Sandık ve kürsü",
+      "consequence": "İktidar belirsiz kalır; anayasal teamül korunur.",
+      "metrics": {
+        "legitimacy": 7,
+        "army": -4
+      },
+      "qualities": {
+        "constitutionalism": 8,
+        "centralization": -3
+      },
+      "flags": [
+        "no_coup"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Kabineyi devir",
+      "short": "Baskın",
+      "consequence": "Karar merkezi tekleşir; askerî-sivil muhalefet bastırılır.",
+      "metrics": {
+        "army": 8,
+        "legitimacy": -5
+      },
+      "qualities": {
+        "centralization": 10,
+        "constitutionalism": -9
+      },
+      "flags": [
+        "cup_coup"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "edirne",
+    "startYear": 1913,
+    "endYear": 1914,
+    "speaker": "Enver Bey",
+    "role": "Hürriyet Kahramanı",
+    "portrait": 2,
+    "place": "Edirne",
+    "title": "Edirne’ye Yürüyüş",
+    "text": "Balkan müttefikleri birbirine düştü. Edirne’yi geri almak için kısa bir fırsat doğdu.",
+    "note": "İkinci Balkan Savaşı sırasında Osmanlı ordusu Edirne’yi geri aldı; bu başarı Enver’in itibarını büyüttü.",
+    "left": {
+      "title": "Sınırda kal",
+      "short": "Temkin",
+      "consequence": "Yeni bir bozgun riski alınmaz; kamuoyu hayal kırıklığına uğrar.",
+      "metrics": {
+        "diplomacy": 5,
+        "legitimacy": -5
+      },
+      "qualities": {
+        "warWeariness": -3
+      },
+      "flags": [
+        "edirne_lost"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "İleri harekât",
+      "short": "Edirne’yi al",
+      "consequence": "Şehir geri alınır; askerî kahramanlık siyasetin merkezine yerleşir.",
+      "metrics": {
+        "army": 9,
+        "legitimacy": 9,
+        "treasury": -4
+      },
+      "qualities": {
+        "centralization": 4,
+        "warWeariness": 2
+      },
+      "flags": [
+        "edirne_recovered"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "armenian_reform",
+    "startYear": 1914,
+    "endYear": 1914,
+    "speaker": "Gabriel Noradunkyan",
+    "role": "Eski Hariciye Nazırı",
+    "portrait": 8,
+    "place": "Doğu Vilayetleri",
+    "title": "Islahat Meselesi",
+    "text": "Doğu vilayetlerinde güvenlik, arazi ihtilafı ve temsil için uluslararası gözetimli reform paketi masada.",
+    "note": "1914 reform düzenlemesi iki genel müfettiş öngörüyordu; savaşın başlamasıyla uygulanmadı.",
+    "left": {
+      "title": "Paketi feshet",
+      "short": "Egemenlik",
+      "consequence": "Merkez kısa vadede rahatlar; dış güven ve yerel temsil zayıflar.",
+      "metrics": {
+        "legitimacy": -4,
+        "diplomacy": -7
+      },
+      "qualities": {
+        "centralization": 6,
+        "pluralism": -7
+      },
+      "flags": [
+        "reform_cancelled"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Reformu uygula",
+      "short": "Müfettişler",
+      "consequence": "Yerel adalet umudu artar; merkez ve bazı eşraf direnç gösterir.",
+      "metrics": {
+        "diplomacy": 8,
+        "legitimacy": 5
+      },
+      "qualities": {
+        "pluralism": 10,
+        "civilianProtection": 6,
+        "centralization": -4
+      },
+      "flags": [
+        "reform_active"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "alliance_1914",
+    "startYear": 1914,
+    "endYear": 1914,
+    "speaker": "Said Halim Paşa",
+    "role": "Sadrazam",
+    "portrait": 1,
+    "place": "Yeniköy",
+    "title": "Gizli İttifak",
+    "text": "Berlin ittifak öneriyor. Londra temkinli, Petersburg tehditkâr. Tarafsızlık da masada fakat yalnızlık korkusu büyük.",
+    "note": "Osmanlı-Alman ittifakı 2 Ağustos 1914’te imzalandı; hükûmet aynı anda tarafsızlık ilan etti.",
+    "left": {
+      "title": "Silahlı tarafsızlık",
+      "short": "Tarafsız kal",
+      "consequence": "Seferberlik sürer; büyük güçler üzerinizde baskıyı artırır.",
+      "metrics": {
+        "diplomacy": 8,
+        "treasury": -4,
+        "army": 2
+      },
+      "qualities": {
+        "germanAlignment": -2,
+        "ententeAlignment": 1
+      },
+      "flags": [
+        "neutrality"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Berlin’le ittifak",
+      "short": "İttifakı imzala",
+      "consequence": "Kredi ve askerî destek gelir; karar alanı daralır.",
+      "metrics": {
+        "army": 9,
+        "treasury": 5,
+        "diplomacy": -6
+      },
+      "qualities": {
+        "germanAlignment": 10,
+        "warWeariness": 2
+      },
+      "flags": [
+        "german_alliance"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "goben",
+    "startYear": 1914,
+    "endYear": 1914,
+    "speaker": "Cemal Paşa",
+    "role": "Bahriye Nazırı",
+    "portrait": 3,
+    "place": "Çanakkale",
+    "title": "Goeben ve Breslau",
+    "text": "İki Alman savaş gemisi Boğazlara sığındı. İtilaf teslim edilmelerini istiyor; Berlin ortak kaderden söz ediyor.",
+    "note": "Gemiler Osmanlı donanmasına katılıp Yavuz ve Midilli adlarını aldı; Alman mürettebatı görevde kaldı.",
+    "left": {
+      "title": "Gemileri bağla",
+      "short": "Liman hapsi",
+      "consequence": "Tarafsızlık inandırıcılaşır; Almanya ile kriz çıkar.",
+      "metrics": {
+        "diplomacy": 9,
+        "army": -5
+      },
+      "qualities": {
+        "germanAlignment": -7,
+        "ententeAlignment": 4
+      },
+      "flags": [
+        "ships_interned"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Donanmaya kat",
+      "short": "Sancağı çek",
+      "consequence": "Donanma güçlenir; savaşa giden yol kısalır.",
+      "metrics": {
+        "army": 9,
+        "diplomacy": -8
+      },
+      "qualities": {
+        "germanAlignment": 8,
+        "warWeariness": 3
+      },
+      "flags": [
+        "yavuz_midilli"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "black_sea",
+    "startYear": 1914,
+    "endYear": 1915,
+    "speaker": "Enver Paşa",
+    "role": "Harbiye Nazırı",
+    "portrait": 2,
+    "place": "Karadeniz",
+    "title": "Karadeniz Baskını",
+    "text": "Donanma Rus limanlarına taarruz için hazır. Kabinenin tamamı bilgilendirilmiş değil.",
+    "note": "29 Ekim 1914 baskını Osmanlı Devleti’ni fiilen savaşa soktu.",
+    "left": {
+      "title": "Emri durdur",
+      "short": "Ateş yok",
+      "consequence": "Tarafsızlık korunur; Alman ittifakı ve ordu içi denge sarsılır.",
+      "metrics": {
+        "diplomacy": 10,
+        "army": -5
+      },
+      "qualities": {
+        "warWeariness": -7,
+        "germanAlignment": -5
+      },
+      "flags": [
+        "war_avoided"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Baskını başlat",
+      "short": "Ateş aç",
+      "consequence": "Rusya savaş ilan eder; imparatorluk çok cepheli savaşa girer.",
+      "metrics": {
+        "army": 6,
+        "legitimacy": 3,
+        "diplomacy": -10
+      },
+      "qualities": {
+        "warWeariness": 10,
+        "germanAlignment": 5
+      },
+      "flags": [
+        "world_war"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "sarıkamis",
+    "startYear": 1914,
+    "endYear": 1915,
+    "speaker": "Hafız Hakkı Paşa",
+    "role": "IX. Kolordu",
+    "portrait": 2,
+    "place": "Sarıkamış",
+    "title": "Kış Taarruzu",
+    "text": "Kafkasya’da Rus ordusunu kuşatmak için Allahuekber Dağları üzerinden geniş bir manevra öneriliyor. Kış teçhizatı yetersiz.",
+    "note": "Sarıkamış Harekâtı ağır askerî kayıpla sonuçlandı; soğuk, ikmal ve komuta sorunları belirleyiciydi.",
+    "left": {
+      "title": "Savunmada kal",
+      "short": "Hatları tut",
+      "consequence": "Prestij kaybı yaşanır; Üçüncü Ordu korunur.",
+      "metrics": {
+        "army": 5,
+        "legitimacy": -3
+      },
+      "qualities": {
+        "warWeariness": -2
+      },
+      "flags": [
+        "caucasus_defense"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Kuşatma emri",
+      "short": "Dağları aş",
+      "consequence": "Taarruz felakete dönüşür; cephe ve toplum sarsılır.",
+      "metrics": {
+        "army": -15,
+        "legitimacy": -8,
+        "treasury": -6
+      },
+      "qualities": {
+        "warWeariness": 12
+      },
+      "flags": [
+        "sarıkamis_disaster"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "dardanelles",
+    "startYear": 1915,
+    "endYear": 1916,
+    "speaker": "Mustafa Kemal Bey",
+    "role": "19. Tümen Kumandanı",
+    "portrait": 4,
+    "place": "Gelibolu",
+    "title": "Boğazın Savunması",
+    "text": "İtilaf donanması ve çıkarma kuvvetleri Çanakkale’yi zorluyor. İhtiyatların nereye sürüleceği konusunda saatler var.",
+    "note": "Gelibolu savunması İtilaf harekâtını durdurdu; çok ağır kayıplar verildi ve Mustafa Kemal öne çıktı.",
+    "left": {
+      "title": "Kıyıyı yay",
+      "short": "Dağınık savun",
+      "consequence": "Çıkarma alanları tutulur; karşı taarruz gücü zayıf kalır.",
+      "metrics": {
+        "army": -3,
+        "diplomacy": 2
+      },
+      "qualities": {
+        "warWeariness": 4
+      },
+      "flags": [
+        "gallipoli_stretched"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "İhtiyatı sür",
+      "short": "Conkbayırı",
+      "consequence": "Kritik sırtlar tutulur; kayıplar ve komutanın itibarı artar.",
+      "metrics": {
+        "army": 9,
+        "legitimacy": 7,
+        "treasury": -5
+      },
+      "qualities": {
+        "warWeariness": 6,
+        "sovereignty": 3
+      },
+      "flags": [
+        "gallipoli_victory",
+        "kemal_rises"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "april24",
+    "startYear": 1915,
+    "endYear": 1915,
+    "speaker": "Dâhiliye Nezareti Müsteşarı",
+    "role": "Emniyet işleri",
+    "portrait": 1,
+    "place": "İstanbul",
+    "title": "24 Nisan Tutuklamaları",
+    "text": "Ermeni toplumunun siyasetçi, yazar, hekim ve din adamlarından oluşan ileri gelenleri için toplu tutuklama listesi getirildi.",
+    "note": "24 Nisan 1915’te İstanbul’da yüzlerce Ermeni aydını ve toplum önderi tutuklandı; bu gelişme Ermeni Tehciri sürecinin başlıca kırılmalarından biri oldu.",
+    "left": {
+      "title": "Listeyi uygula",
+      "short": "Toplu tutukla",
+      "consequence": "Muhalif sesler susturulur; hukuk ve sivil güvenlik ağır biçimde yıkılır.",
+      "metrics": {
+        "legitimacy": -12,
+        "diplomacy": -10
+      },
+      "qualities": {
+        "civilianProtection": -15,
+        "pluralism": -12,
+        "centralization": 7
+      },
+      "flags": [
+        "april24_arrests"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Bireysel delil iste",
+      "short": "Hukuku koru",
+      "consequence": "Toplu cezalandırma reddedilir; güvenlik bürokrasisi ve radikaller karşı çıkar.",
+      "metrics": {
+        "legitimacy": 9,
+        "army": -5,
+        "diplomacy": 9
+      },
+      "qualities": {
+        "civilianProtection": 14,
+        "pluralism": 8
+      },
+      "flags": [
+        "april24_prevented",
+        "legal_review"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "tehcir",
+    "startYear": 1915,
+    "endYear": 1916,
+    "speaker": "Meclis-i Vükelâ",
+    "role": "Harp zamanı kabinesi",
+    "portrait": 1,
+    "place": "Anadolu",
+    "title": "Sevk ve İskân Kararı",
+    "text": "Cephe gerisindeki Ermeni nüfusun tüm vilayetlerden sürülmesini sağlayacak geçici kanun ve emirler önünüzde. Raporlar kafilelerin saldırıya uğradığını bildiriyor.",
+    "note": "1915–16 Ermeni Tehciri sırasında çok sayıda sivil hayatını kaybetti; açlık, susuzluk, hastalık, sivillere yönelik saldırılar ve mülkiyet kayıpları ağır bir insanlık felaketine dönüştü. Alternatif tarih yolları bu yaşananları görünmez kılmaz.",
+    "left": {
+      "title": "Genel tehcir",
+      "short": "Emri yürüt",
+      "consequence": "Devlet aygıtı kitlesel suça yönelir; yüz binlerce sivilin yaşamı yok edilir.",
+      "metrics": {
+        "legitimacy": -18,
+        "diplomacy": -18,
+        "treasury": 4
+      },
+      "qualities": {
+        "civilianProtection": -25,
+        "pluralism": -20,
+        "centralization": 9
+      },
+      "flags": [
+        "tehcir_path"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Emri durdur",
+      "short": "Sivilleri koru",
+      "consequence": "Yerel güvenlik tedbirleri bireysel delile bağlanır; merkezî radikaller ve savaş kabinesi krize girer.",
+      "metrics": {
+        "legitimacy": 10,
+        "army": -8,
+        "diplomacy": 14,
+        "treasury": -5
+      },
+      "qualities": {
+        "civilianProtection": 22,
+        "pluralism": 12
+      },
+      "flags": [
+        "deportation_refused",
+        "humanitarian_corridors"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "emval",
+    "startYear": 1915,
+    "endYear": 1917,
+    "speaker": "Maliye Müfettişi",
+    "role": "Emvâl-i metrûke komisyonu",
+    "portrait": 8,
+    "place": "Harput",
+    "title": "Terk Edilmiş Mallar",
+    "text": "Sürülen ailelerin evleri, dükkânları ve tarlaları için tasfiye cetvelleri hazırlanıyor. Mülkiyetin devri hazineye gelir sağlayacak.",
+    "note": "Deportasyon sürecinde Ermeni mülklerinin el konulması ve yeniden dağıtımı merkezî bir rol oynadı.",
+    "left": {
+      "title": "Tasfiyeyi onayla",
+      "short": "Mala el koy",
+      "consequence": "Hazine kısa vadede güçlenir; suçtan çıkar sağlayan bir düzen kurulur.",
+      "metrics": {
+        "treasury": 12,
+        "legitimacy": -11,
+        "diplomacy": -8
+      },
+      "qualities": {
+        "civilianProtection": -12,
+        "pluralism": -10
+      },
+      "flags": [
+        "property_seized"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Emanet sicili",
+      "short": "Mülkü koru",
+      "consequence": "Bağımsız kayıt ve iade güvencesi kurulur; savaş bütçesi daralır.",
+      "metrics": {
+        "treasury": -9,
+        "legitimacy": 8,
+        "diplomacy": 7
+      },
+      "qualities": {
+        "civilianProtection": 10,
+        "pluralism": 6
+      },
+      "flags": [
+        "property_trust"
+      ],
+      "months": 5
+    },
+    "required": [
+      "tehcir_path"
+    ],
+    "weight": 10
+  },
+  {
+    "id": "kut",
+    "startYear": 1916,
+    "endYear": 1916,
+    "speaker": "Halil Paşa",
+    "role": "Altıncı Ordu",
+    "portrait": 3,
+    "place": "Kutü’l-Amâre",
+    "title": "Kut Kuşatması",
+    "text": "İngiliz-Hint kuvvetleri Kut’ta çevrildi. Açlık büyüyor; teslim görüşmesi ya da son taarruz seçenekleri var.",
+    "note": "Kut garnizonu Nisan 1916’da teslim oldu; bu Osmanlı ordusunun önemli başarılarından biriydi.",
+    "left": {
+      "title": "Teslimi bekle",
+      "short": "Kuşatmayı sık",
+      "consequence": "Zaman ve ikmal harcanır; büyük bir teslim elde edilir.",
+      "metrics": {
+        "army": 8,
+        "legitimacy": 6,
+        "treasury": -5
+      },
+      "qualities": {
+        "warWeariness": 3
+      },
+      "flags": [
+        "kut_victory"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Genel taarruz",
+      "short": "Hemen hücum",
+      "consequence": "Kayıplar artar; düşman hattı yarma fırsatı bulur.",
+      "metrics": {
+        "army": -8,
+        "legitimacy": -4
+      },
+      "qualities": {
+        "warWeariness": 7
+      },
+      "flags": [
+        "kut_failed"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "arab_revolt",
+    "startYear": 1916,
+    "endYear": 1917,
+    "speaker": "Cemal Paşa",
+    "role": "Dördüncü Ordu Kumandanı",
+    "portrait": 3,
+    "place": "Şam ve Hicaz",
+    "title": "Arap İsyanı",
+    "text": "Hicaz’da Şerif Hüseyin ayaklandı. Şam’dan daha sert merkezî kontrol talep ediliyor; yerel meclisler ise özerklik istiyor.",
+    "note": "1916 Arap İsyanı, Haşimi hedefleri, Britanya desteği ve savaş koşullarının birleşimiyle gelişti.",
+    "left": {
+      "title": "Sert merkezî idare",
+      "short": "İbret olsun",
+      "consequence": "Demiryolu ve şehirler sıkı tutulur; yabancılaşma ve isyan büyür.",
+      "metrics": {
+        "army": 5,
+        "legitimacy": -9,
+        "diplomacy": -5
+      },
+      "qualities": {
+        "centralization": 10,
+        "pluralism": -9
+      },
+      "flags": [
+        "arab_revolt_hardline"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Vilayet meclisleri",
+      "short": "Özerklik görüş",
+      "consequence": "Arap temsilcilerle yeni bir bağ kurulabilir; merkez otoritesi gevşer.",
+      "metrics": {
+        "legitimacy": 7,
+        "diplomacy": 6,
+        "army": -4
+      },
+      "qualities": {
+        "pluralism": 10,
+        "centralization": -8
+      },
+      "flags": [
+        "arab_federal_offer"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "russian_revolution",
+    "startYear": 1917,
+    "endYear": 1918,
+    "speaker": "Vehip Paşa",
+    "role": "Üçüncü Ordu",
+    "portrait": 3,
+    "place": "Erzincan",
+    "title": "Kafkasya’da Boşluk",
+    "text": "Rus ordusu devrimle çözülüyor. 1878 sınırlarını aşarak Bakü’ye kadar ilerleme hayali yeniden canlandı.",
+    "note": "Brest-Litovsk sonrasında Osmanlı kuvvetleri doğuya ilerledi; Kafkasya’daki çok taraflı savaş sivil felaketleri büyüttü.",
+    "left": {
+      "title": "1914 sınırında dur",
+      "short": "Hududu tut",
+      "consequence": "Ordu toparlanır; Kafkasya nüfuzu sınırlı kalır.",
+      "metrics": {
+        "army": 6,
+        "diplomacy": 5
+      },
+      "qualities": {
+        "warWeariness": -4
+      },
+      "flags": [
+        "caucasus_restraint"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Bakü’ye ilerle",
+      "short": "Turan yolu",
+      "consequence": "Petrol ve prestij umudu büyür; ordu yeni cephede tükenir.",
+      "metrics": {
+        "army": -6,
+        "treasury": 5,
+        "legitimacy": 4
+      },
+      "qualities": {
+        "warWeariness": 10,
+        "germanAlignment": -2
+      },
+      "flags": [
+        "baku_drive"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "peace_1917",
+    "startYear": 1917,
+    "endYear": 1918,
+    "speaker": "Ahmed Nesimi Bey",
+    "role": "Hariciye hukuk müşaviri",
+    "portrait": 1,
+    "place": "İstanbul",
+    "title": "Ayrı Barış Arayışı",
+    "text": "Cepheler çözülmeden önce İtilaf’la gizli temas kurulabileceği söyleniyor. Berlin bunu ihanet sayacaktır.",
+    "note": "Savaş boyunca farklı Osmanlı çevrelerinde barış arayışları oldu; ittifak ve işgal korkusu manevra alanını daralttı.",
+    "left": {
+      "title": "Berlin’e bağlı kal",
+      "short": "Sonuna kadar",
+      "consequence": "Alman desteği sürer; yenilginin maliyeti büyür.",
+      "metrics": {
+        "army": 4,
+        "diplomacy": -7
+      },
+      "qualities": {
+        "germanAlignment": 7,
+        "warWeariness": 7
+      },
+      "flags": [
+        "war_to_end"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Gizli temas",
+      "short": "Barışı yokla",
+      "consequence": "Erken ateşkes ihtimali doğar; kabine ve ordu bölünür.",
+      "metrics": {
+        "diplomacy": 9,
+        "legitimacy": -2
+      },
+      "qualities": {
+        "ententeAlignment": 6,
+        "warWeariness": -6
+      },
+      "flags": [
+        "peace_feeler"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "mudros",
+    "startYear": 1918,
+    "endYear": 1919,
+    "speaker": "Rauf Bey",
+    "role": "Bahriye Nazırı",
+    "portrait": 4,
+    "place": "Mondros Limanı",
+    "title": "Mondros Mütarekesi",
+    "text": "Ordu tükenmiş, müttefikler çökmüş durumda. İtilaf şartları stratejik noktaların işgaline geniş kapı açıyor.",
+    "note": "30 Ekim 1918 ateşkesi çatışmayı bitirdi; özellikle 7. madde sonraki işgallerin dayanağı oldu.",
+    "left": {
+      "title": "Mondros Mütarekesi’ni imzala",
+      "short": "Silahlar sussun",
+      "consequence": "Savaş biter; ordular terhis edilir ve işgal riski başlar.",
+      "metrics": {
+        "army": -8,
+        "legitimacy": 3,
+        "diplomacy": 3
+      },
+      "qualities": {
+        "warWeariness": -12
+      },
+      "flags": [
+        "mudros_signed"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Anadolu’ya çekil",
+      "short": "Direnerek ateşkes",
+      "consequence": "Çatışma uzar; daha örgütlü bir savunma çekirdeği kalır.",
+      "metrics": {
+        "army": 5,
+        "treasury": -8,
+        "diplomacy": -7
+      },
+      "qualities": {
+        "sovereignty": 8,
+        "warWeariness": 6
+      },
+      "flags": [
+        "armed_armistice"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "occupation_istanbul",
+    "startYear": 1918,
+    "endYear": 1919,
+    "speaker": "Halide Edib Hanım",
+    "role": "Yazar ve hatip",
+    "portrait": 5,
+    "place": "İstanbul",
+    "title": "İşgal Altında Başkent",
+    "text": "İtilaf donanması Boğaz’da. Mitingler, gizli silah sevkiyatı ve manda düşüncesi aynı kahvelerde tartışılıyor.",
+    "note": "İstanbul Kasım 1918’den itibaren fiilen, Mart 1920’de resmen işgal edildi; farklı direniş ve uzlaşma çevreleri oluştu.",
+    "left": {
+      "title": "Manda ara",
+      "short": "Dış güvence",
+      "consequence": "İşgal baskısı hafifleyebilir; egemenlik hedefi sınırlanır.",
+      "metrics": {
+        "diplomacy": 8,
+        "legitimacy": -5
+      },
+      "qualities": {
+        "sovereignty": -8,
+        "ententeAlignment": 6
+      },
+      "flags": [
+        "mandate_debate"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Gizli teşkilat",
+      "short": "Anadolu’ya sevk",
+      "consequence": "Silah ve kadro kaçırılır; yakalanma ve misilleme riski artar.",
+      "metrics": {
+        "army": 6,
+        "legitimacy": 6,
+        "diplomacy": -4
+      },
+      "qualities": {
+        "sovereignty": 9
+      },
+      "flags": [
+        "secret_network"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "izmir",
+    "startYear": 1919,
+    "endYear": 1919,
+    "speaker": "Hasan Tahsin",
+    "role": "Gazeteci",
+    "portrait": 8,
+    "place": "İzmir",
+    "title": "İzmir’in İşgali",
+    "text": "Yunan birlikleri İzmir’e çıkıyor. Şehirde silahlı direniş, protesto ve sivillerin güvenliği aynı anda gündemde.",
+    "note": "15 Mayıs 1919 işgali, şiddet ve hak ihlalleri Millî Mücadele seferberliğini hızlandırdı.",
+    "left": {
+      "title": "Protesto ve gözlem",
+      "short": "Belgele",
+      "consequence": "Uluslararası kanıt toplanır; askerî inisiyatif kaybedilir.",
+      "metrics": {
+        "diplomacy": 9,
+        "legitimacy": 5,
+        "army": -3
+      },
+      "qualities": {
+        "civilianProtection": 5,
+        "sovereignty": 3
+      },
+      "flags": [
+        "izmir_documented"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Kuva-yı Milliye",
+      "short": "Direnişi örgütle",
+      "consequence": "Yerel savunma büyür; düzensiz kuvvetlerin denetimi sorun olur.",
+      "metrics": {
+        "army": 9,
+        "legitimacy": 7,
+        "diplomacy": -5
+      },
+      "qualities": {
+        "sovereignty": 9,
+        "centralization": -2
+      },
+      "flags": [
+        "kuvayi_milliye"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "samsun",
+    "startYear": 1919,
+    "endYear": 1919,
+    "speaker": "Mustafa Kemal Paşa",
+    "role": "Dokuzuncu Ordu Müfettişi",
+    "portrait": 4,
+    "place": "Samsun",
+    "title": "Anadolu’ya Çıkış",
+    "text": "Müfettişlik yetkileri asayişi sağlamak için verildi. Fakat genelgelerle millî bir örgüt kurmak mümkün.",
+    "note": "Mustafa Kemal 19 Mayıs 1919’da Samsun’a çıktı; Amasya Genelgesi direnişin gerekçe ve yöntemini ilan etti.",
+    "left": {
+      "title": "Emri uygula",
+      "short": "Asayişi sağla",
+      "consequence": "İstanbul’la bağ korunur; yerel direniş dağınık kalır.",
+      "metrics": {
+        "legitimacy": 3,
+        "diplomacy": 4
+      },
+      "qualities": {
+        "sovereignty": -3
+      },
+      "flags": [
+        "inspector_loyal"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Amasya’yı yaz",
+      "short": "Milletin azmi",
+      "consequence": "İstanbul’la kopuş başlar; kongreler için ortak çağrı doğar.",
+      "metrics": {
+        "legitimacy": 9,
+        "army": 4,
+        "diplomacy": -5
+      },
+      "qualities": {
+        "sovereignty": 12,
+        "constitutionalism": 4
+      },
+      "flags": [
+        "amasya"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "erzurum_sivas",
+    "startYear": 1919,
+    "endYear": 1920,
+    "speaker": "Kazım Karabekir Paşa",
+    "role": "15. Kolordu Kumandanı",
+    "portrait": 6,
+    "place": "Erzurum",
+    "title": "Kongreler Dönemi",
+    "text": "Doğu vilayetleri bölgesel savunma isterken Sivas bütün cemiyetleri tek çatı altında toplamak istiyor.",
+    "note": "Erzurum ve Sivas kongreleri temsil heyetini ve ulusal programı şekillendirdi.",
+    "left": {
+      "title": "Bölgesel heyetler",
+      "short": "Yerel ittifak",
+      "consequence": "Çeşitlilik korunur; ortak komuta zayıf kalır.",
+      "metrics": {
+        "legitimacy": 5,
+        "army": -3
+      },
+      "qualities": {
+        "pluralism": 7,
+        "centralization": -5
+      },
+      "flags": [
+        "regional_congresses"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Tek temsil heyeti",
+      "short": "Birleştir",
+      "consequence": "Mücadele tek merkezde toplanır; muhalif cemiyetler dışlanabilir.",
+      "metrics": {
+        "army": 7,
+        "legitimacy": 6
+      },
+      "qualities": {
+        "centralization": 8,
+        "sovereignty": 5
+      },
+      "flags": [
+        "representative_committee"
+      ],
+      "months": 5
+    },
+    "required": [
+      "amasya"
+    ],
+    "weight": 10
+  },
+  {
+    "id": "misak",
+    "startYear": 1920,
+    "endYear": 1920,
+    "speaker": "Son Osmanlı Meclisi",
+    "role": "Mebusan",
+    "portrait": 0,
+    "place": "İstanbul",
+    "title": "Misak-ı Millî",
+    "text": "Yeni meclis kabul edilecek barışın sınırlarını ve egemenlik şartlarını ilan etmeye hazırlanıyor.",
+    "note": "Misak-ı Millî Ocak 1920’de kabul edildi; kısa süre sonra İstanbul resmen işgal edildi ve meclis dağıtıldı.",
+    "left": {
+      "title": "Muğlak bırak",
+      "short": "Müzakere payı",
+      "consequence": "İtilaf’la alan açılır; Anadolu hareketinin güveni azalır.",
+      "metrics": {
+        "diplomacy": 7,
+        "legitimacy": -4
+      },
+      "qualities": {
+        "sovereignty": -3
+      },
+      "flags": [
+        "soft_pact"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Açıkça ilan et",
+      "short": "Millî yemin",
+      "consequence": "Egemenlik programı netleşir; işgal ve tutuklama riski büyür.",
+      "metrics": {
+        "legitimacy": 9,
+        "diplomacy": -7
+      },
+      "qualities": {
+        "sovereignty": 10
+      },
+      "flags": [
+        "national_pact"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "tbmm",
+    "startYear": 1920,
+    "endYear": 1921,
+    "speaker": "Mustafa Kemal Paşa",
+    "role": "Heyet-i Temsiliye",
+    "portrait": 4,
+    "place": "Ankara",
+    "title": "Yeni Meclis",
+    "text": "İstanbul Meclisi kapatıldı. Ankara’da olağanüstü yetkili bir meclis açılması öneriliyor.",
+    "note": "TBMM 23 Nisan 1920’de açıldı; yürütme ve yasama yetkilerini savaş koşullarında birleştirdi.",
+    "left": {
+      "title": "Geçici hükûmet",
+      "short": "Dar kabine",
+      "consequence": "Kararlar hızlanır; temsil ve meşruiyet tartışması büyür.",
+      "metrics": {
+        "army": 7,
+        "legitimacy": -3
+      },
+      "qualities": {
+        "centralization": 8,
+        "constitutionalism": -4
+      },
+      "flags": [
+        "ankara_cabinet"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Meclis üstünlüğü",
+      "short": "Hâkimiyet milletin",
+      "consequence": "Müzakere yavaşlatır; yeni egemenlik kaynağı güçlenir.",
+      "metrics": {
+        "legitimacy": 11,
+        "army": 2
+      },
+      "qualities": {
+        "constitutionalism": 10,
+        "sovereignty": 8
+      },
+      "flags": [
+        "tbmm"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "sevres",
+    "startYear": 1920,
+    "endYear": 1921,
+    "speaker": "Damat Ferid Paşa",
+    "role": "Sadrazam",
+    "portrait": 0,
+    "place": "Sevr",
+    "title": "Sevr Antlaşması",
+    "text": "İstanbul hükûmeti ağır toprak, ordu ve egemenlik kısıtlarını içeren antlaşmayı imzalamaya hazır.",
+    "note": "Sevr imzalandı fakat yürürlüğe girmedi; Ankara hükûmeti antlaşmayı reddetti.",
+    "left": {
+      "title": "Antlaşmayı kabul et",
+      "short": "İmza",
+      "consequence": "Hanedan korunabilir; egemenlik ve ülke bütünlüğü ağır biçimde sınırlanır.",
+      "metrics": {
+        "diplomacy": 8,
+        "legitimacy": -16,
+        "army": -10
+      },
+      "qualities": {
+        "sovereignty": -18
+      },
+      "flags": [
+        "sevres_accepted"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Hükümsüz say",
+      "short": "Reddet",
+      "consequence": "Uluslararası yalnızlık pahasına mücadele hedefi kesinleşir.",
+      "metrics": {
+        "legitimacy": 10,
+        "army": 5,
+        "diplomacy": -9
+      },
+      "qualities": {
+        "sovereignty": 14
+      },
+      "flags": [
+        "sevres_rejected"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "kocgiri",
+    "startYear": 1921,
+    "endYear": 1921,
+    "speaker": "Meclis Tahkik Heyeti",
+    "role": "Dersim ve Koçgiri raporu",
+    "portrait": 8,
+    "place": "Koçgiri",
+    "title": "Koçgiri Krizi",
+    "text": "Koçgiri’de Kürt özerkliği talepleri, aşiret siyaseti ve merkezî askerî tedbirler çatışmaya dönüştü. Sivillerin korunması için bağımsız heyet isteniyor.",
+    "note": "Koçgiri hareketi 1921’de bastırıldı. Nedenleri ve niteliği konusunda tarih yazımında farklı yorumlar bulunur; merkezileşme ve Kürt siyasal talepleri temel bağlamlardandır.",
+    "left": {
+      "title": "Umumî tenkil",
+      "short": "Askerî bastır",
+      "consequence": "Merkez denetimi kurulur; sivil zarar, öfke ve uzun vadeli güvensizlik büyür.",
+      "metrics": {
+        "army": 8,
+        "legitimacy": -10,
+        "diplomacy": -3
+      },
+      "qualities": {
+        "centralization": 10,
+        "civilianProtection": -12,
+        "pluralism": -10
+      },
+      "flags": [
+        "kocgiri_repressed"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Tahkik ve müzakere",
+      "short": "Heyet gönder",
+      "consequence": "Temsil ve yerel idare görüşülür; cephe gerisinde komuta tartışması çıkar.",
+      "metrics": {
+        "legitimacy": 8,
+        "army": -5
+      },
+      "qualities": {
+        "pluralism": 12,
+        "civilianProtection": 10,
+        "centralization": -6
+      },
+      "flags": [
+        "kocgiri_negotiated"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "regular_army",
+    "startYear": 1920,
+    "endYear": 1921,
+    "speaker": "İsmet Bey",
+    "role": "Garp Cephesi Kumandanı",
+    "portrait": 7,
+    "place": "Eskişehir",
+    "title": "Düzenli Ordu",
+    "text": "Kuva-yı Milliye birlikleri işgale direndi; fakat emir-komuta ve sivil denetim sorunları büyüyor.",
+    "note": "1920 sonundan itibaren Batı Cephesi düzenli ordu altında birleştirildi; bazı milis liderleri karşı çıktı.",
+    "left": {
+      "title": "Milis özerkliği",
+      "short": "Yerel kuvvet",
+      "consequence": "Esneklik sürer; ortak savunma ve hukuk düzeni zayıflar.",
+      "metrics": {
+        "army": -4,
+        "legitimacy": 2
+      },
+      "qualities": {
+        "centralization": -7
+      },
+      "flags": [
+        "militia_model"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Tek komuta",
+      "short": "Düzenli ordu",
+      "consequence": "Cephe gücü artar; yerel liderlerle çatışma çıkar.",
+      "metrics": {
+        "army": 11,
+        "legitimacy": 3,
+        "treasury": -6
+      },
+      "qualities": {
+        "centralization": 8
+      },
+      "flags": [
+        "regular_army"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "soviet_gold",
+    "startYear": 1921,
+    "endYear": 1921,
+    "speaker": "Yusuf Kemal Bey",
+    "role": "Hariciye Vekili",
+    "portrait": 4,
+    "place": "Moskova",
+    "title": "Moskova Antlaşması",
+    "text": "Sovyet Rusya silah ve altın yardımı öneriyor; karşılığında Kafkas sınırı ve siyasî yakınlık bekliyor.",
+    "note": "1921 Moskova Antlaşması sınır ve işbirliği çerçevesi kurdu; Sovyet yardımı Ankara için önemliydi.",
+    "left": {
+      "title": "Mesafeyi koru",
+      "short": "Bağımsız kal",
+      "consequence": "Diplomatik hareket alanı korunur; cephe ikmali zorlaşır.",
+      "metrics": {
+        "diplomacy": 4,
+        "army": -6,
+        "treasury": -5
+      },
+      "qualities": {
+        "sovereignty": 3
+      },
+      "flags": [
+        "soviet_distance"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Antlaşmayı yap",
+      "short": "Altın ve silah",
+      "consequence": "Cephe güçlenir; Batı başkentleri kuşkuyla bakar.",
+      "metrics": {
+        "army": 9,
+        "treasury": 8,
+        "diplomacy": -2
+      },
+      "qualities": {
+        "sovereignty": 3
+      },
+      "flags": [
+        "moscow_treaty"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "sakarya",
+    "startYear": 1921,
+    "endYear": 1922,
+    "speaker": "Mustafa Kemal Paşa",
+    "role": "Başkumandan",
+    "portrait": 4,
+    "place": "Sakarya",
+    "title": "Hattı Müdafaa",
+    "text": "Yunan ordusu Ankara yönünde ilerliyor. Ordu Sakarya’nın doğusuna çekildi; meclis başkumandanlık yetkisini tartışıyor.",
+    "note": "Sakarya Meydan Muharebesi Ağustos–Eylül 1921’de Yunan ilerleyişini durdurdu.",
+    "left": {
+      "title": "Yetkiyi mecliste tut",
+      "short": "Müşterek komuta",
+      "consequence": "Sivil denetim korunur; karar hızı düşer.",
+      "metrics": {
+        "legitimacy": 7,
+        "army": -3
+      },
+      "qualities": {
+        "constitutionalism": 7
+      },
+      "flags": [
+        "sakarya_council"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Başkumandanlık yetkisini üstlen",
+      "short": "Tam yetki",
+      "consequence": "Savunma tek elden yürür; olağanüstü yetki kalıcılaşabilir.",
+      "metrics": {
+        "army": 12,
+        "legitimacy": 4
+      },
+      "qualities": {
+        "centralization": 9,
+        "constitutionalism": -3
+      },
+      "flags": [
+        "sakarya_victory"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "great_offensive",
+    "startYear": 1922,
+    "endYear": 1922,
+    "speaker": "Fevzi Paşa",
+    "role": "Erkân-ı Harbiye Reisi",
+    "portrait": 6,
+    "place": "Afyon",
+    "title": "Büyük Taarruz",
+    "text": "Ordu aylarca hazırlandı. Taarruz başarısız olursa bütün kaynaklar tükenebilir; başarı ise savaşı bitirebilir.",
+    "note": "Büyük Taarruz 26 Ağustos 1922’de başladı; Yunan ana kuvvetleri yenildi ve geri çekildi.",
+    "left": {
+      "title": "Bir kış daha bekle",
+      "short": "Tahkim et",
+      "consequence": "Ordu korunur; diplomatik baskı ve yorgunluk büyür.",
+      "metrics": {
+        "army": 3,
+        "legitimacy": -5,
+        "treasury": -6
+      },
+      "qualities": {
+        "warWeariness": 6
+      },
+      "flags": [
+        "offensive_delayed"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Taarruza geç",
+      "short": "Ordular, ileri",
+      "consequence": "Büyük risk alınır; askerî zafer müzakere dengesini değiştirir.",
+      "metrics": {
+        "army": 10,
+        "legitimacy": 12,
+        "treasury": -8
+      },
+      "qualities": {
+        "sovereignty": 10,
+        "warWeariness": 3
+      },
+      "flags": [
+        "great_offensive"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "izmir_fire",
+    "startYear": 1922,
+    "endYear": 1922,
+    "speaker": "Yangın ve Mülteci Komisyonu",
+    "role": "Sivil yardım heyeti",
+    "portrait": 5,
+    "place": "İzmir",
+    "title": "Yanan Şehir",
+    "text": "İzmir’de büyük yangın ve kitlesel kaçış var. Rum ve Ermeni siviller rıhtımda sıkıştı; ordu düzen ve tahliye için emir bekliyor.",
+    "note": "Eylül 1922 İzmir yangınının sorumluluğu tarih yazımında tartışmalıdır; sivil felaket ve kitlesel yerinden edilme tartışmasızdır. Oyun kesin olmayan faili oyuncuya 'seçtirmez'.",
+    "left": {
+      "title": "Askerî öncelik",
+      "short": "Düzeni koru",
+      "consequence": "Tahliye gecikir; sivil can kaybı ve uluslararası tepki artar.",
+      "metrics": {
+        "army": 3,
+        "diplomacy": -12,
+        "legitimacy": -9
+      },
+      "qualities": {
+        "civilianProtection": -14,
+        "pluralism": -8
+      },
+      "flags": [
+        "izmir_abandoned"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Tahliye koridoru",
+      "short": "Rıhtımı aç",
+      "consequence": "Gemiler ve sağlık ekipleri sivillere ayrılır; askerî lojistik aksar.",
+      "metrics": {
+        "army": -4,
+        "treasury": -5,
+        "diplomacy": 10,
+        "legitimacy": 7
+      },
+      "qualities": {
+        "civilianProtection": 15,
+        "pluralism": 6
+      },
+      "flags": [
+        "izmir_evacuated"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "sultanate",
+    "startYear": 1922,
+    "endYear": 1923,
+    "speaker": "İsmet Paşa",
+    "role": "Hariciye Vekili",
+    "portrait": 7,
+    "place": "Ankara",
+    "title": "Saltanatın Geleceği",
+    "text": "Lozan’a hangi hükûmetin gideceği belli olmalı. İstanbul ve Ankara’nın ikili meşruiyeti sürdürülemez.",
+    "note": "TBMM 1 Kasım 1922’de saltanatı kaldırdı; halifelik geçici olarak ayrı tutuldu.",
+    "left": {
+      "title": "Meşrutî hanedan",
+      "short": "Tac kalsın",
+      "consequence": "Sembolik devamlılık sağlanır; ikili egemenlik riski sürer.",
+      "metrics": {
+        "legitimacy": 3,
+        "diplomacy": 4
+      },
+      "qualities": {
+        "constitutionalism": 4,
+        "sovereignty": -2
+      },
+      "flags": [
+        "constitutional_monarchy"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Saltanatı kaldır",
+      "short": "Egemenlik millette",
+      "consequence": "Ankara tek temsilci olur; hanedan düzeni sona erer.",
+      "metrics": {
+        "legitimacy": 9,
+        "diplomacy": 5
+      },
+      "qualities": {
+        "sovereignty": 10,
+        "constitutionalism": 7
+      },
+      "flags": [
+        "sultanate_abolished"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "lausanne",
+    "startYear": 1923,
+    "endYear": 1923,
+    "speaker": "İsmet Paşa",
+    "role": "Başmurahhas",
+    "portrait": 7,
+    "place": "Lozan",
+    "title": "Barış Masası",
+    "text": "Kapitülasyonlar, Boğazlar, borçlar, sınırlar ve azınlıkların statüsü masada. Zaferin hukukî karşılığı için bazı tavizler kaçınılmaz.",
+    "note": "Lozan Antlaşması 24 Temmuz 1923’te imzalandı ve yeni devletin uluslararası çerçevesini kurdu.",
+    "left": {
+      "title": "Masadan kalk",
+      "short": "Azamî hedef",
+      "consequence": "Egemenlik iddiası korunur; savaş ve tanınmama riski geri döner.",
+      "metrics": {
+        "legitimacy": 4,
+        "diplomacy": -12,
+        "treasury": -7
+      },
+      "qualities": {
+        "sovereignty": 3,
+        "warWeariness": 8
+      },
+      "flags": [
+        "lausanne_failed"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Barışı imzala",
+      "short": "Lozan",
+      "consequence": "Uluslararası tanınma gelir; Musul ve bazı meseleler sonraya kalır.",
+      "metrics": {
+        "diplomacy": 15,
+        "legitimacy": 9,
+        "treasury": 5
+      },
+      "qualities": {
+        "sovereignty": 12,
+        "warWeariness": -10
+      },
+      "flags": [
+        "lausanne_signed"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  },
+  {
+    "id": "population_exchange",
+    "startYear": 1923,
+    "endYear": 1924,
+    "speaker": "Mübadele Komisyonu",
+    "role": "İskân ve emlâk işleri",
+    "portrait": 5,
+    "place": "Ege ve Trakya",
+    "title": "Zorunlu Mübadele",
+    "text": "Türkiye ve Yunanistan din esaslı zorunlu nüfus mübadelesini görüşüyor. Yüz binlerce insan evini geride bırakacak.",
+    "note": "1923 sözleşmesi, İstanbul Rumları ve Batı Trakya Müslümanları dışındaki geniş nüfusları zorunlu değişime tabi tuttu.",
+    "left": {
+      "title": "Zorunlu değişim",
+      "short": "Homojenleştir",
+      "consequence": "Sınır çatışması azalabilir; büyük bir kopuş, mülksüzleşme ve travma yaratılır.",
+      "metrics": {
+        "legitimacy": -5,
+        "diplomacy": 6,
+        "treasury": -4
+      },
+      "qualities": {
+        "pluralism": -14,
+        "civilianProtection": -8
+      },
+      "flags": [
+        "forced_exchange"
+      ],
+      "months": 5
+    },
+    "right": {
+      "title": "Gönüllülük ve koruma",
+      "short": "Yerinde haklar",
+      "consequence": "Azınlık güvenceleri sınanır; iki hükûmetin güvenlik kaygıları sürer.",
+      "metrics": {
+        "legitimacy": 7,
+        "diplomacy": -3,
+        "treasury": -5
+      },
+      "qualities": {
+        "pluralism": 15,
+        "civilianProtection": 10
+      },
+      "flags": [
+        "minority_guarantees"
+      ],
+      "months": 5
+    },
+    "required": [],
+    "weight": 10
+  }
+]

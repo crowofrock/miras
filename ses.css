@@ -1,0 +1,33 @@
+/* Ses ayarı penceresi (ortak) ve telefondaki sahne hareketleri. Bilgisayarınkiler masaustu.css içinde. */
+.ses-ayar { display: grid; gap: 1.1rem; margin: 1.2rem 0 1.5rem; }
+.ses-ayar label { display: grid; grid-template-columns: 6rem 1fr 3.2rem; align-items: center; gap: 1rem; font-weight: 700; }
+.ses-ayar b { text-align: right; font-variant-numeric: tabular-nums; }
+.ses-ayar input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 2.75rem; margin: 0; background: transparent; cursor: pointer; }
+.ses-ayar input[type=range]::-webkit-slider-runnable-track { height: .4rem; border-radius: 1rem; background: linear-gradient(90deg, #8f2f29 var(--dolu, 50%), rgba(13,18,22,.2) var(--dolu, 50%)); }
+.ses-ayar input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 1.5rem; height: 1.5rem; margin-top: -.55rem; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #c3483e, #7d231e 70%); box-shadow: 0 .15rem .4rem rgba(0,0,0,.4); }
+.ses-ayar input[type=range]::-moz-range-track { height: .4rem; border-radius: 1rem; background: rgba(13,18,22,.2); }
+.ses-ayar input[type=range]::-moz-range-progress { height: .4rem; border-radius: 1rem; background: #8f2f29; }
+.ses-ayar input[type=range]::-moz-range-thumb { width: 1.5rem; height: 1.5rem; border: 0; border-radius: 50%; background: #a5332b; }
+.ses-ayar input:focus-visible { outline: 2px solid #8f2f29; outline-offset: 3px; border-radius: .3rem; }
+.ses-ayar .ses-kapat { grid-template-columns: auto 1fr; justify-items: start; padding-top: 1rem; border-top: 1px solid rgba(13,18,22,.18); cursor: pointer; }
+.ses-kapat input { width: 1.4rem; height: 1.4rem; accent-color: #8f2f29; color-scheme: light; }
+#ses-durum { position: fixed; z-index: 90; left: 50%; bottom: 1.6rem; margin: 0; padding: .5rem 1.1rem; transform: translateX(-50%); border-radius: .2rem; background: rgba(8,12,17,.9); color: #f3e4c3; font-size: .95rem; pointer-events: none; }
+#ses-dugme { position: absolute; z-index: 5; right: .8rem; top: calc(env(safe-area-inset-top) + .6rem); width: auto; min-height: 44px; padding: 0 .8rem; }
+#intro[data-stage="title"] #ses-dugme { display: none; }
+
+/* ---------- Telefon: tanecikler, dönem kartı, mühür ---------- */
+html:not(.masaustu) .m-tane { position: fixed; inset: 0; z-index: 3; width: 100%; height: 100%; pointer-events: none; }
+html:not(.masaustu) .m-tane[data-yer="bolum"] { z-index: 61; }
+html:not(.masaustu) .m-bolum { position: fixed; inset: 0; z-index: 60; display: grid; align-items: end; overflow: hidden; color: var(--paper-light); background: #04070b; animation: t-ac .35s ease both; }
+html:not(.masaustu) .m-bolum.biter { opacity: 0; transition: opacity .4s ease; }
+html:not(.masaustu) .m-bolum i { position: absolute; inset: 0 0 14%; background: center / cover no-repeat; animation: t-yaklas 7s ease-out both; }
+html:not(.masaustu) .m-bolum i::after { content: ""; position: absolute; inset: 0 0 -1px; background: linear-gradient(180deg, rgba(4,7,11,.45), transparent 22%, transparent 48%, rgba(4,7,11,.82) 78%, #04070b); }
+html:not(.masaustu) .m-bolum div { position: relative; z-index: 2; width: min(100%, 36rem); margin: 0 auto; padding: 0 1.4rem calc(var(--safe-bottom) + 5.2rem); text-align: center; text-shadow: 0 .1rem 1rem #000, 0 0 .4rem rgba(0,0,0,.8); }
+html:not(.masaustu) .m-bolum small { color: #e0b665; font-size: 1rem; font-weight: 700; letter-spacing: .1em; }
+html:not(.masaustu) .m-bolum h2 { margin: .5rem 0 .7rem; font: 800 clamp(2rem, 10vw, 3.4rem)/1.05 var(--typewriter); overflow-wrap: break-word; }
+html:not(.masaustu) .m-bolum p { margin: 0; font: 1.12rem/1.5 var(--typewriter); }
+html:not(.masaustu) .m-bolum > span { position: absolute; z-index: 3; left: 0; right: 0; bottom: calc(var(--safe-bottom) + 1.7rem); color: #b7a983; font-size: .88rem; text-align: center; }
+html:not(.masaustu) .muhurlu::after { content: ""; position: absolute; z-index: 5; left: 50%; top: 50%; width: 6.4rem; height: 6.4rem; margin: -3.2rem; border-radius: 47% 53% 51% 49% / 52% 47% 53% 48%; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%235a1310' stroke-width='2.2' opacity='.8'%3E%3Ccircle cx='30' cy='30' r='19'/%3E%3Cpath d='M35 19a12 12 0 1 0 0 22 9.5 9.5 0 1 1 0-22z' fill='%235a1310' stroke='none'/%3E%3Cpath d='M41 25l1.6 3.4 3.7.4-2.8 2.5.8 3.7-3.3-1.9-3.3 1.9.8-3.7-2.8-2.5 3.7-.4z' fill='%235a1310' stroke='none'/%3E%3C/g%3E%3C/svg%3E") center / 100%, radial-gradient(circle at 36% 30%, #d2564c, #9f2d26 52%, #6c1914); box-shadow: 0 .3rem .8rem rgba(40,6,3,.6); animation: t-muhur .11s cubic-bezier(.6,0,.9,.5) both; }
+@keyframes t-ac { from { opacity: 0; } }
+@keyframes t-yaklas { from { transform: scale(1.1); } }
+@keyframes t-muhur { from { transform: scale(2.3) rotate(-24deg); opacity: .4; } to { transform: rotate(-9deg); } }

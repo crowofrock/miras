@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#071521">
+  <meta name="description" content="1889–1925 arasında geçen, tarih sıralı karar kartlarına dayalı özgün alternatif tarih oyunu.">
+  <title>Miras: Son İmparatorluk</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/simge-64.png">
+  <link rel="apple-touch-icon" href="assets/simge-512.png">
+  <meta name="apple-itunes-app" content="app-id=6836984470">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Miras: Son İmparatorluk">
+  <meta property="og:description" content="Osmanlı’nın son yılları sizin kararlarınızla değişsin. Tarayıcıda açılır, ücretsizdir, üyelik istemez.">
+  <meta property="og:image" content="https://crowofrock.github.io/miras/cizim/paylas.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://crowofrock.github.io/miras/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Miras: Son İmparatorluk">
+  <meta name="twitter:description" content="Osmanlı’nın son yılları sizin kararlarınızla değişsin. Tarayıcıda açılır, ücretsizdir, üyelik istemez.">
+  <meta name="twitter:image" content="https://crowofrock.github.io/miras/cizim/paylas.jpg">
+  <link rel="stylesheet" href="styles.css?v=46">
+  <link rel="stylesheet" href="masaustu.css?v=my24bqnu">
+  <link rel="stylesheet" href="ses.css?v=my24bqnu">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <main id="app" class="app-shell">
+    <section id="intro" class="screen home" data-stage="title" aria-labelledby="game-title">
+      <div class="home-art" aria-hidden="true">
+        <div class="home-picture"><i class="home-lamp"></i></div>
+        <div class="home-shade"></div>
+      </div>
+      <div id="home-scroll" class="home-scroll">
+        <header class="home-title">
+          <p class="eyebrow">1889 — 1925</p>
+          <h1 id="game-title"><span>Miras</span> Son İmparatorluk</h1>
+          <p class="intro-line">Kararları siz verin, tarih değişsin.</p>
+        </header>
+        <div id="home-menu" class="home-menu" inert>
+          <button id="continue-btn" class="home-file" hidden></button>
+          <button id="start-btn" class="home-file"></button>
+          <button id="home-daily" class="home-daily"></button>
+          <h2>Sizin hikâyeniz</h2>
+          <div id="home-life" class="home-people"></div>
+          <h2>Karakterler</h2>
+          <div id="home-people" class="home-people"></div>
+          <h2>Yeni Dönemler</h2>
+          <div id="home-eras" class="home-eras"></div>
+          <nav class="home-links" aria-label="Ana menü">
+            <button id="modes-btn"><strong>Oyun Modları</strong><span id="home-modes-note"></span></button>
+            <button id="archive-btn"><strong>Finaller</strong><span id="ending-count"></span><i id="home-progress" aria-hidden="true"></i></button>
+            <button id="sources-btn"><strong>Tarihsel yaklaşım</strong><span>Ne gerçek, ne hayal?</span></button>
+          </nav>
+          <p id="scene-count" class="home-foot"></p>
+        </div>
+      </div>
+      <button id="home-enter" class="home-enter"><span>Başlamak için dokunun</span></button>
+    </section>
+
+    <section id="prologue" class="screen prologue-screen" hidden aria-label="Tarihsel giriş">
+      <div class="prologue-top"><span>HİKÂYENİN BAŞI</span><span id="prologue-count">01 / 09</span></div>
+      <div class="prologue-progress-track"><div id="prologue-progress"></div></div>
+      <article id="prologue-card" class="prologue-card" tabindex="0" aria-live="polite" aria-label="Giriş kartı. Sola kaydırarak devam edin.">
+        <div id="prologue-art" class="prologue-art" role="img" aria-label="Dönem sahnesi illüstrasyonu"></div>
+        <div class="prologue-paper">
+          <p id="prologue-date" class="eyebrow"></p><h2 id="prologue-title"></h2><p id="prologue-text"></p>
+          <dl id="prologue-metrics" class="prologue-metrics" hidden></dl>
+        </div>
+      </article>
+      <p class="prologue-hint">Devam etmek için sola kaydırın</p>
+      <div class="prologue-controls"><button id="prologue-prev" class="button secondary">← Geri</button><button id="prologue-next" class="button primary">Devam →</button></div>
+      <button id="prologue-skip" class="text-button">Girişi geç</button>
+    </section>
+
+    <section id="game" class="screen game-screen" hidden aria-label="Oyun sahnesi">
+      <header class="game-header">
+        <button id="menu-btn" class="icon-button" aria-label="Ana menü">‹</button>
+        <div class="date-lockup"><span id="chapter">MEŞRUTİYET</span><span id="date">Temmuz 1908</span><small id="turn">Karar 1</small></div>
+        <button id="history-btn" class="icon-button" aria-label="Verdiğiniz kararlar">↺</button>
+      </header>
+
+      <div id="meters" class="meters" aria-label="Devlet dengeleri"></div>
+
+      <div class="stage">
+        <div id="choice-preview-left" class="choice-preview left" aria-hidden="true"></div>
+        <div id="choice-preview-right" class="choice-preview right" aria-hidden="true"></div>
+        <article id="decision-card" class="decision-card" tabindex="0" aria-live="polite">
+          <div id="portrait" class="portrait" role="img">
+            <div class="portrait-shade"></div>
+            <div id="portrait-credit" class="portrait-credit"></div>
+            <button id="face-btn" class="face-button" hidden><img id="face-img" alt=""><span id="face-name"></span></button>
+            <div class="speaker-lockup"><h2 id="speaker"></h2><p id="role"></p></div>
+          </div>
+          <div class="card-copy">
+            <div class="card-meta"><span id="place"></span><button id="note-btn" class="note-button">Tarihçe</button></div>
+            <h3 id="card-title"></h3>
+            <p id="card-text"></p>
+            <div id="continuity" class="continuity" hidden></div>
+          </div>
+        </article>
+      </div>
+
+      <div id="choices" class="choices" aria-label="Karar seçenekleri">
+        <button id="left-btn" class="choice-button left"><span class="arrow">←</span><span class="choice-copy"><span id="left-label" class="choice-title"></span><small id="left-effects" class="choice-effects"></small></span></button>
+        <button id="right-btn" class="choice-button right"><span class="choice-copy"><span id="right-label" class="choice-title"></span><small id="right-effects" class="choice-effects"></small></span><span class="arrow">→</span></button>
+      </div>
+      <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <section id="ending" class="screen ending-screen" hidden aria-labelledby="ending-title">
+      <p id="ending-eyebrow" class="eyebrow">Son</p>
+      <div id="ending-art" class="ending-art" aria-hidden="true" hidden></div>
+      <div id="ending-symbol" class="ending-symbol" aria-hidden="true">✦</div>
+      <h2 id="ending-title"></h2>
+      <p id="ending-subtitle" class="ending-subtitle"></p>
+      <div id="ending-body" class="ending-body"></div>
+      <div id="ending-meters" class="ending-meters"></div>
+      <div id="ending-extra" class="ending-extra"></div>
+      <button id="share-btn" class="button secondary">Sonucumu paylaş</button>
+      <button id="restart-btn" class="button primary">Yeniden oyna</button>
+      <button id="ending-menu-btn" class="text-button">Ana menü</button>
+    </section>
+
+    <section id="modes" class="screen ledger-screen" hidden aria-labelledby="modes-title">
+      <header class="ledger-head"><button id="modes-back" class="icon-button" aria-label="Ana menü">‹</button><h2 id="modes-title">Oyun Modları</h2></header>
+      <div id="modes-list" class="ledger-body"></div>
+    </section>
+
+    <section id="brief" class="screen ledger-screen" hidden aria-labelledby="brief-title">
+      <header class="ledger-head"><button id="brief-back" class="icon-button" aria-label="Geri">‹</button><h2 id="brief-title"></h2></header>
+      <div id="brief-body" class="ledger-body"></div>
+      <div class="ledger-actions"><button id="brief-resume" class="button secondary" hidden>Devam et</button><button id="brief-start" class="button primary">Başlat</button></div>
+    </section>
+
+    <section id="creator" class="screen ledger-screen" hidden aria-label="Karakterinizi yaratın">
+      <header class="ledger-head"><button id="creator-back" class="icon-button" aria-label="Geri">‹</button><h2>Karakterinizi yaratın</h2><span id="creator-count"></span></header>
+      <div class="creator-stage">
+        <figure><img id="creator-face" alt="Karakterinizin yüzü"><figcaption id="creator-name"></figcaption></figure>
+        <div class="creator-tools"><div id="creator-ages" class="creator-ages" role="group" aria-label="Yaşınız"></div><button id="creator-random" class="creator-random">Rastgele yüz</button></div>
+      </div>
+      <div id="creator-body" class="ledger-body creator-body"></div>
+      <div class="ledger-actions"><button id="creator-next" class="button primary">Devam</button></div>
+    </section>
+
+    <section id="archive" class="screen ledger-screen" hidden aria-labelledby="archive-title">
+      <header class="ledger-head"><button id="archive-back" class="icon-button" aria-label="Ana menü">‹</button><h2 id="archive-title">Finaller</h2></header>
+      <div id="archive-tabs" class="ledger-tabs" role="group" aria-label="Final bölümleri"></div>
+      <div id="archive-body" class="ledger-body"></div>
+    </section>
+  </main>
+
+  <dialog id="modal" class="modal">
+    <div class="modal-inner">
+      <button id="modal-close" class="modal-close" aria-label="Pencereyi kapat">×</button>
+      <div id="modal-content"></div>
+    </div>
+  </dialog>
+  <dialog id="curtain" class="modal curtain" aria-labelledby="curtain-btn">
+    <div class="curtain-inner"><div id="curtain-content"></div><button id="curtain-btn" class="button primary"></button></div>
+  </dialog>
+  <script src="web-kabuk.js?v=my24bqnu"></script>
+  <script src="canli.js?v=my24bqnu"></script>
+  <script src="masaustu.js?v=my24bqnu"></script>
+  <script src="ses.js?v=my24bqnu"></script>
+    <script>document.head.append(Object.assign(document.createElement("script"), { type: "module", src: window.mirasGiris + "?v=my24bqnu" }));</script>
+</body>
+</html>

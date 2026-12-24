@@ -1,0 +1,17 @@
+{
+  "name": "Miras: Son İmparatorluk",
+  "short_name": "Miras",
+  "description": "1908–1923 alternatif tarih karar oyunu",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071521",
+  "theme_color": "#071521",
+  "icons": [
+    {
+      "src": "assets/simge-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
